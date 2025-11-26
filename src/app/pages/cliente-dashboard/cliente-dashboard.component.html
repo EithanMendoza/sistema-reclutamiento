@@ -1,0 +1,238 @@
+<div class="min-h-screen bg-gray-50 pb-12">
+
+  <div class="bg-white border-b border-gray-200 sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 bg-emerald-600 rounded-lg flex items-center justify-center text-white">
+             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5">
+               <path fill-rule="evenodd" d="M3 2.25a.75.75 0 01.75.75v.54l1.838-.46a9.75 9.75 0 016.725.738l.108.054a8.25 8.25 0 005.58.652l3.109-.732a.75.75 0 01.917.81 47.784 47.784 0 00.005 10.337.75.75 0 01-.574.812l-3.114.733a9.75 9.75 0 01-6.594-.158l-.108-.054a8.25 8.25 0 00-5.69-.625l-2.202.55V21a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75z" clip-rule="evenodd" />
+             </svg>
+          </div>
+          <div>
+            <h1 class="text-xl font-bold text-gray-900 tracking-tight">Portal Corporativo</h1>
+            <p class="text-xs text-gray-500">Seguimiento de Talento</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+           <div class="hidden sm:block text-right">
+              <p class="text-sm font-bold text-gray-900">Empresa Demo</p>
+              <p class="text-xs text-gray-500">Cliente Premium</p>
+           </div>
+           <div class="w-10 h-10 bg-emerald-100 rounded-full border-2 border-white shadow-sm flex items-center justify-center text-emerald-600">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                <path fill-rule="evenodd" d="M7.5 6a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM3.751 20.105a8.25 8.25 0 0116.498 0 .75.75 0 01-.437.695A18.683 18.683 0 0112 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 01-.437-.695z" clip-rule="evenodd" />
+              </svg>
+           </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  
+  <div class="max-w-6xl mx-auto px-4 py-8">
+    
+    <div class="mb-8 bg-white p-8 rounded-2xl border border-gray-100 shadow-sm relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-50 rounded-bl-full -mr-8 -mt-8 pointer-events-none"></div>
+      
+      <div class="relative z-10">
+        <h1 class="text-3xl font-bold text-gray-900 mb-2">Visión General</h1>
+        <p class="text-gray-500 max-w-2xl">
+          Monitorea el progreso de tus requisiciones y revisa los candidatos propuestos por el equipo de reclutamiento en tiempo real.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+       <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4">
+          <div class="w-12 h-12 bg-teal-50 rounded-xl flex items-center justify-center text-teal-600">
+             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+               <path fill-rule="evenodd" d="M5.625 1.5H9a3.75 3.75 0 013.75 3.75v1.875c0 1.036.84 1.875 1.875 1.875H16.5a3.75 3.75 0 013.75 3.75v7.875c0 1.035-.84 1.875-1.875 1.875H5.625a1.875 1.875 0 01-1.875-1.875V3.375c0-1.036.84-1.875 1.875-1.875zM12.75 12a.75.75 0 00-1.5 0v2.25H9a.75.75 0 000 1.5h2.25V18a.75.75 0 001.5 0v-2.25H15a.75.75 0 000-1.5h-2.25V12z" clip-rule="evenodd" />
+               <path d="M14.25 5.25a5.23 5.23 0 00-1.279-3.434 9.768 9.768 0 016.963 6.963A5.23 5.23 0 0016.5 7.5h-1.875a1.875 1.875 0 01-1.875-1.875V5.25z" />
+             </svg>
+          </div>
+          <div>
+             <p class="text-sm text-gray-500 font-bold uppercase">Requisiciones</p>
+             <p class="text-2xl font-bold text-gray-900">{{ totalVacantes }}</p>
+          </div>
+       </div>
+
+       <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4">
+          <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-blue-600">
+             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+               <path d="M4.5 6.375a4.125 4.125 0 118.25 0 4.125 4.125 0 01-8.25 0zM14.25 8.625a3.375 3.375 0 116.75 0 3.375 3.375 0 01-6.75 0zM1.5 19.125a7.125 7.125 0 0114.25 0v.003l-.001.119a.75.75 0 01-.363.63 13.067 13.067 0 01-6.761 1.873c-2.472 0-4.786-.684-6.76-1.873a.75.75 0 01-.364-.63l-.001-.122zM17.25 19.128l-.001.144a2.25 2.25 0 01-.233.96 10.088 10.088 0 005.06-1.01.75.75 0 00.42-.643 4.875 4.875 0 00-6.957-4.611 8.586 8.586 0 011.71 5.157v.003z" />
+             </svg>
+          </div>
+          <div>
+             <p class="text-sm text-gray-500 font-bold uppercase">Total Talento</p>
+             <p class="text-2xl font-bold text-gray-900">{{ totalCandidatos }}</p>
+          </div>
+       </div>
+
+       <div class="bg-white p-5 rounded-xl shadow-sm border border-gray-100 flex items-center gap-4">
+          <div class="w-12 h-12 bg-amber-50 rounded-xl flex items-center justify-center text-amber-600">
+             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+               <path fill-rule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zM12.75 6a.75.75 0 00-1.5 0v6c0 .414.336.75.75.75h4.5a.75.75 0 000-1.5h-3.75V6z" clip-rule="evenodd" />
+             </svg>
+          </div>
+          <div>
+             <p class="text-sm text-gray-500 font-bold uppercase">En Proceso</p>
+             <p class="text-2xl font-bold text-gray-900">{{ candidatosEnProceso }}</p>
+          </div>
+       </div>
+    </div>
+
+    <div class="grid gap-5">
+      
+      <div *ngIf="vacantes.length === 0" class="bg-white p-12 rounded-xl border-2 border-dashed border-gray-200 text-center">
+        <div class="w-16 h-16 bg-gray-100 rounded-full mx-auto mb-4 flex items-center justify-center text-gray-400">
+           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-8 h-8">
+             <path fill-rule="evenodd" d="M3.375 3C2.339 3 1.5 3.84 1.5 4.875v.75c0 1.036.84 1.875 1.875 1.875h17.25c1.035 0 1.875-.84 1.875-1.875v-.75C22.5 3.839 21.66 3 20.625 3H3.375zM22.5 9.75v8.25c0 1.035-.84 1.875-1.875 1.875H3.375A1.875 1.875 0 011.5 18V9.75M8.25 21h7.5a2.25 2.25 0 002.25-2.25v-3.75a2.25 2.25 0 00-2.25-2.25h-7.5a2.25 2.25 0 00-2.25 2.25v3.75a2.25 2.25 0 002.25 2.25z" clip-rule="evenodd" />
+           </svg>
+        </div>
+        <p class="text-gray-900 font-medium text-lg">No hay vacantes activas</p>
+        <p class="text-sm text-gray-500 mt-1">Contacta a tu reclutador asignado para más detalles.</p>
+      </div>
+
+      <div *ngFor="let v of vacantes" 
+           class="bg-white p-0 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 border border-gray-200 group overflow-hidden">
+        
+        <div class="flex flex-col md:flex-row">
+          
+          <div class="w-full md:w-2 bg-teal-500 group-hover:bg-emerald-500 transition-colors"></div>
+
+          <div class="p-6 flex-1 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+             
+             <div class="flex items-start gap-4">
+                <div class="hidden sm:flex w-14 h-14 bg-gray-50 rounded-xl items-center justify-center border border-gray-100 flex-shrink-0 text-gray-400 group-hover:text-teal-600 transition-colors">
+                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                     <path fill-rule="evenodd" d="M7.5 6a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM3.751 20.105a8.25 8.25 0 0116.498 0 .75.75 0 01-.437.695A18.683 18.683 0 0112 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 01-.437-.695z" clip-rule="evenodd" />
+                   </svg>
+                </div>
+
+                <div>
+                   <h2 class="text-xl font-bold text-gray-900 group-hover:text-teal-700 transition-colors">{{ v.titulo }}</h2>
+                   
+                   <div class="flex items-center gap-3 mt-2">
+                      <div class="flex items-center gap-1.5">
+                         <div class="w-2 h-2 rounded-full bg-teal-500"></div>
+                         <span class="text-xs font-bold uppercase tracking-wide text-gray-500">Estado:</span>
+                         <span class="text-xs font-bold uppercase tracking-wide text-teal-700 bg-teal-50 px-2 py-0.5 rounded border border-teal-100">
+                           {{ v.estado }}
+                         </span>
+                      </div>
+                      <span class="text-gray-300">|</span>
+                      <p class="text-sm text-gray-400">ID: #{{ v.id.slice(0,8) }}</p>
+                   </div>
+                </div>
+             </div>
+
+             <button 
+               (click)="verAvance(v)" 
+               class="w-full md:w-auto bg-white text-gray-700 font-semibold px-6 py-2.5 rounded-lg border border-gray-200 
+                      hover:bg-teal-50 hover:text-teal-700 hover:border-teal-200 
+                      transition-all duration-200 flex items-center justify-center gap-3 shadow-sm group/btn">
+               <div class="text-gray-400 group-hover/btn:text-teal-600 transition-colors">
+                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
+                   <path d="M12 15a3 3 0 100-6 3 3 0 000 6z" />
+                   <path fill-rule="evenodd" d="M1.323 11.447C2.811 6.976 7.028 3.75 12 3.75s9.189 3.226 10.677 7.697a.75.75 0 010 .606c-1.488 4.721-5.705 7.947-10.677 7.947S2.811 16.166 1.323 11.447a.75.75 0 010-.606z" clip-rule="evenodd" />
+                 </svg>
+               </div> 
+               <span>Revisar Candidatos</span>
+             </button>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="vacanteSeleccionada" class="fixed inset-0 bg-gray-900/40 backdrop-blur-sm flex items-center justify-center p-4 z-50 transition-opacity">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-3xl w-full max-h-[85vh] overflow-hidden flex flex-col animate-in fade-in zoom-in-95 duration-200">
+      
+      <div class="bg-white border-b border-gray-200 p-6 flex justify-between items-start">
+        <div class="flex gap-4">
+           <div class="w-12 h-12 bg-teal-100 rounded-xl flex-shrink-0 flex items-center justify-center text-teal-600">
+             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                <path fill-rule="evenodd" d="M2.625 6.75a1.125 1.125 0 112.25 0 1.125 1.125 0 01-2.25 0zm4.875 0A.75.75 0 018.25 6h12a.75.75 0 010 1.5h-12a.75.75 0 01-.75-.75zM2.625 12a1.125 1.125 0 112.25 0 1.125 1.125 0 01-2.25 0zM7.5 12a.75.75 0 01.75-.75h12a.75.75 0 010 1.5h-12A.75.75 0 017.5 12zm-4.875 5.25a1.125 1.125 0 112.25 0 1.125 1.125 0 01-2.25 0zm4.875 0a.75.75 0 01.75-.75h12a.75.75 0 010 1.5h-12a.75.75 0 01-.75-.75z" clip-rule="evenodd" />
+             </svg>
+           </div> 
+           <div>
+              <p class="text-sm font-bold text-teal-600 uppercase tracking-wider mb-1">Reporte de Selección</p>
+              <h2 class="text-2xl font-bold text-gray-900 leading-none">{{ vacanteSeleccionada.titulo }}</h2>
+           </div>
+        </div>
+        <button 
+          (click)="cerrarModal()" 
+          class="w-8 h-8 flex items-center justify-center rounded-full bg-gray-100 text-gray-500 hover:bg-gray-200 transition">
+          <span class="text-xl font-bold leading-none">&times;</span>
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto bg-gray-50 p-6">
+        
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full">
+              <thead>
+                <tr class="bg-gray-50 border-b border-gray-200">
+                  <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Candidato</th>
+                  <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Contacto</th>
+                  <th class="px-6 py-4 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Estatus del Proceso</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-100">
+                <tr *ngFor="let p of postulados" class="hover:bg-gray-50 transition">
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center gap-3">
+                       <div class="w-8 h-8 bg-gradient-to-br from-gray-200 to-gray-300 rounded-full flex items-center justify-center text-gray-500">
+                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4">
+                             <path fill-rule="evenodd" d="M7.5 6a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM3.751 20.105a8.25 8.25 0 0116.498 0 .75.75 0 01-.437.695A18.683 18.683 0 0112 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 01-.437-.695z" clip-rule="evenodd" />
+                          </svg>
+                       </div>
+                       <span class="text-gray-900 font-bold text-sm">{{ p.profiles?.nombre_completo }}</span>
+                    </div>
+                  </td>
+                  
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+                     {{ p.profiles?.email }}
+                  </td>
+
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wide border"
+                      [ngClass]="{
+                        'bg-emerald-50 text-emerald-700 border-emerald-100': p.estado === 'contratado' || p.estado === 'oferta', 
+                        'bg-amber-50 text-amber-700 border-amber-100': p.estado === 'entrevista',
+                        'bg-blue-50 text-blue-700 border-blue-100': p.estado !== 'contratado' && p.estado !== 'entrevista' && p.estado !== 'oferta'
+                      }">
+                      <span class="w-1.5 h-1.5 rounded-full bg-current"></span>
+                      {{ p.estado }}
+                    </span>
+                  </td>
+                </tr>
+                
+                <tr *ngIf="postulados.length === 0">
+                  <td colspan="3" class="px-6 py-12 text-center text-gray-400">
+                    <div class="w-12 h-12 bg-gray-100 rounded-full mx-auto mb-3 flex items-center justify-center">
+                       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6">
+                         <path fill-rule="evenodd" d="M5.47 5.47a.75.75 0 011.06 0L12 10.94l5.47-5.47a.75.75 0 111.06 1.06L13.06 12l5.47 5.47a.75.75 0 11-1.06 1.06L12 13.06l-5.47 5.47a.75.75 0 01-1.06-1.06L10.94 12 5.47 6.53a.75.75 0 010-1.06z" clip-rule="evenodd" />
+                       </svg>
+                    </div>
+                    <p class="font-medium">Sin candidatos en esta etapa</p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <p class="text-xs text-center text-gray-400 mt-4">
+          La información mostrada es confidencial y para uso exclusivo de evaluación.
+        </p>
+      </div>
+    </div>
+  </div>
+
+</div>
